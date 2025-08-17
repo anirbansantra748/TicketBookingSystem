@@ -1,30 +1,55 @@
 package TicketBookingSystem.models;
 
 public class Event {
-    private String eventId;
+    private int eventId;
     private String eventName;
     private String eventDate;
-    private String venue;
+    private String location;
     private int totalSeats;
     private double price;
 
-    public Event(String eventName, String eventDate, String venue, int totalSeats, double price) {
-        this.eventId = java.util.UUID.randomUUID().toString();
+    public Event(int eventId, String eventName, String eventDate, String location, double price, int totalSeats) {
+        this.eventId = eventId;
         this.eventName = eventName;
         this.eventDate = eventDate;
-        this.venue = venue;
-        this.totalSeats = totalSeats;
+        this.location = location;
         this.price = price;
+        this.totalSeats = totalSeats;
     }
 
-    public String getEventId() { return eventId; }
-    public String getEventName() { return eventName; }
-    public String getEventDate() { return eventDate; }
-    public String getVenue() { return venue; }
+    public int getEventId() {
+        return eventId;
+    }
 
-    public int getTotalSeats() { return totalSeats; }
-    public void setTotalSeats(int totalSeats) { this.totalSeats = totalSeats; }
+    public String getEventName() {
+        return eventName;
+    }
 
-    public double getPrice() { return price; }
-    public void setPrice(double price) { this.price = price; }
+    public String getEventDate() {
+        return eventDate;
+    }
+
+    public String getLocation() {
+        return location;
+    }
+
+    public int getTotalSeats() {
+        return totalSeats;
+    }
+
+    public void setTotalSeats(int totalSeats) {
+        this.totalSeats = totalSeats;
+    }
+
+    public double getPrice() {
+        return price;
+    }
+
+    public void setPrice(double price) {
+        this.price = price;
+    }
+    //get vanue and set
+    public String getVenue() {
+        return location;
+    }
 }

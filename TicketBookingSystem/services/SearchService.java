@@ -5,6 +5,7 @@ import java.util.List;
 import TicketBookingSystem.models.Event;
 
 public class SearchService {
+
     public List<Event> searchEvents(Event event,List<Event> events) {
         System.out.println("Searching for events: " + event.getEventName() + " on " + event.getEventDate() + " at " + event.getVenue());
         //search logic  like user give us a event name date and venue in the evnt object if any event matches the criteria we will return it

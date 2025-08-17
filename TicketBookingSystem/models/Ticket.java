@@ -2,14 +2,14 @@ package TicketBookingSystem.models;
 
 public class Ticket {
     private String ticketId;
-    private String eventId;
+    private int eventId;
     private String userId;
     private String seatNumber;
     private double price;
 
-    public Ticket(String ticketId, String eventId, String userId, String seatNumber, double price) {
+    public Ticket(String ticketId, int eventId2, String userId, String seatNumber, double price) {
         this.ticketId = ticketId;
-        this.eventId = eventId;
+        this.eventId = eventId2;
         this.userId = userId;
         this.seatNumber = seatNumber;
         this.price = price;
@@ -23,11 +23,11 @@ public class Ticket {
         this.ticketId = ticketId;
     }
 
-    public String getEventId() {
+    public int getEventId() {
         return eventId;
     }
 
-    public void setEventId(String eventId) {
+    public void setEventId(int eventId) {
         this.eventId = eventId;
     }
 
